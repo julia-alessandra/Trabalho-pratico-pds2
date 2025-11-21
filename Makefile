@@ -35,6 +35,10 @@ else
     ECHO_DOC = 📄 Generating documentation...
 endif
 
+RM_CMD := rm -f
+RMDIR_CMD := rm -rf
+MKDIR_CMD := mkdir -p
+
 CXX := g++
 CXXFLAGS := -std=c++17 -Wall -Wextra -pedantic -Wno-unused-parameter -Iinclude -MMD -MP
 LDFLAGS :=
