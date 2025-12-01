@@ -251,14 +251,14 @@ make doc
 
 ### Visualizando a Documentação
 
-A documentação será gerada na pasta docs/html_doc/. Abra o arquivo index.html no seu navegador:
+A documentação será gerada na pasta docs/html. Abra o arquivo index.html no seu navegador:
 
 ```bash
 # Exemplo Linux/macOS
-xdg-open docs/html_doc/html/index.html
+xdg-open docs/html/index.html
 
 # Exemplo Windows (use no CMD ou PowerShell)
-start docs\html_doc\html\index.html
+start docs\html\index.html
 ```
 
 <h2 id="colaboradores">🤝 Colaboradores</h2>
